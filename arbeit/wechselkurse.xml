@@ -1,1 +1,7 @@
-<!-- Erstellt hier euer eigenes XML-Dokument gemäß dem Datenvertrag der Aufgabe. -->
+<?xml version="1.0" encoding="UTF-8"?>
+<wechselkurse basis="PLN" datum="2026-12-09">
+    <quelle>https://api.nbp.pl/api/exchangerates/tables/a/?format=xml</quelle>
+    <kurs waehrung="EUR">4.4513</kurs>
+    <kurs waehrung="CZK">0.1819</kurs>
+    <kurs waehrung="PLN">1</kurs>
+</wechselkurse>
