@@ -1,0 +1,12 @@
+{
+  "anfrage": "https://api.nbp.pl/api/exchangerates/tables/a/?format=xml",
+  "methode": "GET",
+  "http_status": 200,
+  "content_type": "application/xml; charset=utf-8",
+  "abgerufen_utc": "2026-12-10T09:32:28.144438+00:00",
+  "server_datum": "Thu, 10 Dec 2026 09:32:27 GMT",
+  "kursdatum": "2026-12-09",
+  "tabellennummer": "239/A/NBP/2026",
+  "sha256": "d1355dc73dd9dd0df078ddebd0a4dcbb99ecc8800d4f0d7475264d3caacfd188",
+  "hinweis": "Unveränderte Antwortbytes. Mid ist PLN pro einer Einheit der angegebenen Fremdwährung."
+}
