@@ -1,1 +1,14 @@
-<!-- Erstellt hier eure eigene DTD für das vereinbarte XML-Format. -->
+<!ELEMENT wechselkurse (quelle, kurs+, hinweis?)>
+<!ATTLIST wechselkurse
+    basis (PLN) #REQUIRED
+    datum CDATA #REQUIRED
+>
+
+<!ELEMENT quelle (#PCDATA)>
+
+<!ELEMENT kurs (#PCDATA)>
+<!ATTLIST kurs
+    waehrung (EUR|CZK|PLN) #REQUIRED
+>
+
+<!ELEMENT hinweis (#PCDATA)>
